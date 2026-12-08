@@ -7,8 +7,35 @@
         <description><![CDATA[Just a regular good ol fashioned blog feed]]></description>
         <atom:link href="http://usefulalgorithm.github.io/rss.xml" rel="self"
                    type="application/rss+xml" />
-        <lastBuildDate>Fri, 04 Dec 2026 00:00:00 UT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 00:00:00 UT</lastBuildDate>
         <item>
+    <title>Sara Udon - III</title>
+    <link>http://usefulalgorithm.github.io/posts/2026-12-08-iii-saraudon.html</link>
+    <description><![CDATA[<article>
+    <section class="header">
+        Posted on December  8, 2026
+        
+        <br>
+        
+        Tags: <a title="All pages tagged &#39;2026&#39;." href="/tags/2026.html" rel="tag">2026</a>, <a title="All pages tagged &#39;music&#39;." href="/tags/music.html" rel="tag">music</a>, <a title="All pages tagged &#39;IDM&#39;." href="/tags/IDM.html" rel="tag">IDM</a>, <a title="All pages tagged &#39;electroacoustic&#39;." href="/tags/electroacoustic.html" rel="tag">electroacoustic</a>
+        
+    </section>
+    <section>
+        <p><img src="https://i.discogs.com/RNP6w0acKkWJsRK7gGgcRAe_fPB3UK8ImYNZaP8JRjw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDE3/MTA4LTE3OTQ1Mzk3/NzctNzc1Ni5qcGVn.jpeg" /></p>
+<p>CS + Kreme 跟大阪電氣雙人組 KAKUHAN 出的即興專輯。<a href="https://boomkat.com/artists/sara-udon/releases/5upnjswv/iii">Boomkat</a> 說有點像 Tortoise 或是 Bill Laswell？我是覺得不太像，這張確實仔細聽會覺得鼓機節奏其實很放克，說是 avant-funk 也有其道理，但在此上卻是詭譎而蜿蜒的 electroacoustic 聲響，更像是 Pan Sonic 在最ㄍㄧㄥ的時候會做的聲音。</p>
+<hr />
+<p>Fav tracks: YOHKI II, YOHKI V, YOHKI VI</p>
+<p>Score: 8.4/10</p>
+<p>Release date: 2026-11-12</p>
+<p>Labels: Modern Love</p>
+    </section>
+</article>
+]]></description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 UT</pubDate>
+    <guid>http://usefulalgorithm.github.io/posts/2026-12-08-iii-saraudon.html</guid>
+    <dc:creator>Tsung-Ju Lii</dc:creator>
+</item>
+<item>
     <title>DJ Python - To Accomplish Many Things</title>
     <link>http://usefulalgorithm.github.io/posts/2026-12-04-toaccomplishmanythings-djpython.html</link>
     <description><![CDATA[<article>
@@ -251,33 +278,6 @@
 ]]></description>
     <pubDate>Thu, 12 Nov 2026 00:00:00 UT</pubDate>
     <guid>http://usefulalgorithm.github.io/posts/2026-11-12-intotheboilingdarks-rezzett.html</guid>
-    <dc:creator>Tsung-Ju Lii</dc:creator>
-</item>
-<item>
-    <title>Civilistjävel! - Älvgång</title>
-    <link>http://usefulalgorithm.github.io/posts/2026-11-10-alvgang-civilistjavel.html</link>
-    <description><![CDATA[<article>
-    <section class="header">
-        Posted on November 10, 2026
-        
-        <br>
-        
-        Tags: <a title="All pages tagged &#39;2026&#39;." href="/tags/2026.html" rel="tag">2026</a>, <a title="All pages tagged &#39;music&#39;." href="/tags/music.html" rel="tag">music</a>, <a title="All pages tagged &#39;ambient&#39;." href="/tags/ambient.html" rel="tag">ambient</a>, <a title="All pages tagged &#39;minimal dub&#39;." href="/tags/minimal%20dub.html" rel="tag">minimal dub</a>, <a title="All pages tagged &#39;drone&#39;." href="/tags/drone.html" rel="tag">drone</a>
-        
-    </section>
-    <section>
-        <p><img src="https://f4.bcbits.com/img/a3078191611_10.jpg" /></p>
-<p>確實是有點像 Mika Vainio 的東西，極簡風的 dub techno，但比起鼓機節奏與靜電一般短促的 clicks and cuts，更多的是工業材質的音色，像是潛進水裡聽著不知從哪傳來的敲擊聲，以及有點糊糊的、不那麼犀利的旋律。環境音樂、drone music，聽起來很好睡，但我覺得卻是完全相反，聽感像是什麼難以名狀的破敗景色極為緩慢地在腦海中展開，非常ㄍㄧㄣ。</p>
-<hr />
-<p>Fav tracks: Strinne Ett, Strinne Två, Strinne Fyra, Bjärtrå Ett, Bjärtrå Tre</p>
-<p>Score: 8.6/10</p>
-<p>Release date: 2026-10-23</p>
-<p>Labels: Six of Swords</p>
-    </section>
-</article>
-]]></description>
-    <pubDate>Tue, 10 Nov 2026 00:00:00 UT</pubDate>
-    <guid>http://usefulalgorithm.github.io/posts/2026-11-10-alvgang-civilistjavel.html</guid>
     <dc:creator>Tsung-Ju Lii</dc:creator>
 </item>
 
